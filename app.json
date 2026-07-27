@@ -1,5 +1,9 @@
 {
   "expo": {
+    "scheme": "your-app-scheme",
+    "experiments": {
+      "typedRoutes": true
+    },
     "name": "lab",
     "slug": "lab",
     "version": "1.0.0",
@@ -24,6 +28,7 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": ["expo-router"]
   }
 }
